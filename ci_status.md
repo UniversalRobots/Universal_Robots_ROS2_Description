@@ -70,9 +70,6 @@ upstream changes some pipelines might turn red temporarily which can be expected
       <a href='https://build.ros2.org/job/Jbin_uN64__ur_description__ubuntu_noble_amd64__binary/'><img src='https://build.ros2.org/job/Jbin_uN64__ur_description__ubuntu_noble_amd64__binary/badge/icon?subject=uN64_ur_description'></a>
     </td>
     <td>
-      <a href='https://build.ros2.org/job/Kbin_uN64__ur_description__ubuntu_noble_amd64__binary/'><img src='https://build.ros2.org/job/Kbin_uN64__ur_description__ubuntu_noble_amd64__binary/badge/icon?subject=uN64_ur_description'></a>
-    </td>
-    <td>
       <a href='https://build.ros2.org/job/Lbin_uR64__ur_description__ubuntu_resolute_amd64__binary/'><img src='https://build.ros2.org/job/Lbin_uR64__ur_description__ubuntu_resolute_amd64__binary/badge/icon?subject=uR64_ur_description'></a>
     </td>
     <td>
