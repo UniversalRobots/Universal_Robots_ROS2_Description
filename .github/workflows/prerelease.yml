@@ -12,7 +12,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+<<<<<<< HEAD
         ROS_DISTRO: [jazzy, kilted, rolling]
+=======
+        ROS_DISTRO: [jazzy, lyrical, rolling]
+>>>>>>> d2d53bb (Remove Kilted from repo (#452))
         ROS_REPO: [main]
         PRERELEASE: [true]
     env:
